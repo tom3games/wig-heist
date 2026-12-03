@@ -3,8 +3,8 @@
 //   average: 0.22秒ごとに 1.0秒先まで。技も使うが、手を選ぶのが遅く、狙いが少しぶれる
 //   notech:  ワイヤーを掛けるだけ（離すのは自動・技を使わない）。掛ける向きは先読みで選ぶ
 //   idle:    何もしない（いちばん悪い結果になるはず）
-import { findAnchor, stepRunner, floorAt, canKick, RUN } from './runner.js?v=1'
-import { probe, target, HZ } from './heist.js?v=1'
+import { findAnchor, stepRunner, floorAt, canKick, RUN } from './runner.js?v=7'
+import { probe, target, HZ } from './heist.js?v=7'
 
 const CFG = {
   skilled: { gap: 0.3, every: 0.1, horizon: 1.3, yaws: [0, 0.35, -0.35, 0.7, -0.7, 1.2, -1.2], tech: true, jitter: 0, lag: 0 },

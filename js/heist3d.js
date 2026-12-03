@@ -2,8 +2,8 @@
 // 当たり判定は shared/heist.js。ここは同じ hazSegs / netPos から形を置くだけ
 // 危ない物は全部「赤く光る」で揃える（ワイヤーは水色、輪は金）
 import * as THREE from 'three'
-import { Builder } from './geo.js?v=1'
-import { hazSegs, netPos, HZ, LINE_H, PYLON_X, PYLON_Z } from '../shared/heist.js?v=1'
+import { Builder } from './geo.js?v=7'
+import { hazSegs, netPos, HZ, LINE_H, PYLON_X, PYLON_Z } from '../shared/heist.js?v=7'
 
 const _m = new THREE.Matrix4(), _v = new THREE.Vector3(), _w = new THREE.Vector3(), _q = new THREE.Quaternion(), _s = new THREE.Vector3(), _up = new THREE.Vector3(0, 0, 1)
 const RED = 0xff2a3a

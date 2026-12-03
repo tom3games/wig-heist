@@ -7,8 +7,8 @@
 //   3. 紙一重・ナイスリリース・掛け替え・壁蹴り・急降下で懸賞金が上がる（地面に着かずにつなぐと倍率）
 // 2026-11-09 初版。電流オフィス（狭い社内の通路）が「狭くてプレイしづらい」「広いマップを飛び回って、テクニックで避けたい」で却下された後に作った
 
-import { floorAt, blocked } from './runner.js?v=1'
-import { buildPoles } from './street.js?v=1'
+import { floorAt, blocked } from './runner.js?v=7'
+import { buildPoles } from './street.js?v=7'
 
 export const BASE = { x: 30, y: 0, z: 842, r: 7 }   // 町（town.js）と電柱（street.js）の中心。開始は広場の西
 export const SHOP = BASE
